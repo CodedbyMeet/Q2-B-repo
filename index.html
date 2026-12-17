@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Meet Patel — Linux, cloud, and DevOps enthusiast." />
+  <title>Meet Patel | Cloud & DevOps Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">meet<span>.</span></a>
+      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certifications">Certifications</a>
+        <a class="nav-cta" href="#contact">Let's connect <span>↗</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO CLOUD & DEVOPS OPPORTUNITIES</div>
+        <h1>Building reliable systems.<br /><span>Learning by doing.</span></h1>
+        <p class="hero-text">Hey, I'm Meet — an IT student focused on Linux administration, cloud infrastructure, and DevOps. I enjoy turning concepts into practical, working deployments.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my work <span>↘</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="hero-meta">
+          <div><strong>Linux</strong><span>Administration</span></div>
+          <div><strong>AWS</strong><span>Cloud infrastructure</span></div>
+          <div><strong>DevOps</strong><span>Automation & delivery</span></div>
+        </div>
+      </div>
+      <div class="hero-art" aria-label="Decorative terminal illustration">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="terminal">
+          <div class="terminal-top"><div class="window-dots"><i></i><i></i><i></i></div><span>meet@portfolio: ~</span><span>•••</span></div>
+          <div class="terminal-body">
+            <p><span class="prompt">meet@cloud:~$</span> whoami</p>
+            <p class="output">Linux & Cloud Enthusiast</p>
+            <p><span class="prompt">meet@cloud:~$</span> cat focus.txt</p>
+            <p class="output">Automation<br />Infrastructure as Code<br />Reliable deployments</p>
+            <p><span class="prompt">meet@cloud:~$</span> <span class="cursor">▋</span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-linux"><span>⌘</span> Linux</div>
+        <div class="floating-chip chip-cloud"><span>☁</span> Cloud</div>
+        <div class="floating-chip chip-devops"><span>↻</span> DevOps</div>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">01 / ABOUT ME</p>
+          <h2>Curious mind.<br /><span>Hands-on approach.</span></h2>
+        </div>
+        <div class="about-copy">
+          <p>I'm pursuing an Integrated M.Sc. in IT and building a practical foundation in Linux, networking, cloud services, containers, and CI/CD.</p>
+          <p>I learn best by building labs, troubleshooting failures, and documenting what works. My goal is to grow into a cloud or DevOps role while continuing to explore useful technology products.</p>
+          <div class="about-note"><span class="note-icon">↗</span><span><strong>My approach</strong><br />Build it. Break it. Understand it. Improve it.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading">
+        <div><p class="section-kicker">02 / TOOLKIT</p><h2>Skills I'm building</h2></div>
+        <p class="section-subtitle">A practical toolkit for managing infrastructure and shipping applications.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Linux & Systems</h3><p>RHEL, Ubuntu, shell scripting, Apache, Nginx, system administration</p><div class="tags"><span>RHCSA</span><span>Bash</span><span>Networking</span></div></article>
+        <article class="skill-card"><div class="skill-icon">☁</div><h3>Cloud & AWS</h3><p>EC2, S3, load balancers, target groups, EBS, IAM fundamentals</p><div class="tags"><span>AWS</span><span>Infrastructure</span></div></article>
+        <article class="skill-card"><div class="skill-icon">▦</div><h3>Containers</h3><p>Building images, container networking, persistent volumes, Compose</p><div class="tags"><span>Docker</span><span>Kubernetes</span></div></article>
+        <article class="skill-card"><div class="skill-icon">⟳</div><h3>DevOps & CI/CD</h3><p>Automated builds, image publishing, deployments, pipeline fundamentals</p><div class="tags"><span>GitHub Actions</span><span>Jenkins</span><span>Git</span></div></article>
+      </div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="section-kicker">03 / SELECTED WORK</p><h2>Projects & practical labs</h2></div>
+          <p class="section-subtitle">Hands-on exercises that connect infrastructure concepts to real deployments.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card project-featured"><div class="project-number">01</div><div class="project-content"><p class="project-type">CI/CD · CLOUD DEPLOYMENT</p><h3>Automated Docker Deployment</h3><p>Built a containerized web app and configured GitHub Actions to build and publish the image, then deploy it to an EC2 instance over SSH.</p><div class="tags"><span>Docker</span><span>GitHub Actions</span><span>EC2</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card"><div class="project-number">02</div><div class="project-content"><p class="project-type">CLOUD · LOAD BALANCING</p><h3>AWS Application Load Balancer</h3><p>Configured web servers, a target group, and an Application Load Balancer to test traffic distribution.</p><div class="tags"><span>AWS</span><span>Apache</span><span>ALB</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card"><div class="project-number">03</div><div class="project-content"><p class="project-type">CONTAINERS · STORAGE</p><h3>Persistent Website with Docker</h3><p>Mounted persistent storage into a web-server container and verified that site files remain available across container recreation.</p><div class="tags"><span>Docker Volumes</span><span>Nginx</span></div></div><div class="project-arrow">↗</div></article>
+          <article class="project-card"><div class="project-number">04</div><div class="project-content"><p class="project-type">LINUX · WEB SERVERS</p><h3>Apache Virtual Hosts on RHEL</h3><p>Configured name-based virtual hosts, document roots, and user directories in a RHEL lab environment.</p><div class="tags"><span>RHEL</span><span>Apache</span><span>SELinux</span></div></div><div class="project-arrow">↗</div></article>
+        </div>
+        <p class="project-disclaimer">Project descriptions reflect practical lab work. Add repository links and screenshots as you publish each project.</p>
+      </div>
+    </section>
+
+    <section class="section container" id="certifications">
+      <div class="section-heading">
+        <div><p class="section-kicker">04 / CREDENTIALS</p><h2>Certifications & learning</h2></div>
+      </div>
+      <div class="credential-card">
+        <div class="credential-mark">RH</div>
+        <div class="credential-info"><p class="project-type">RED HAT</p><h3>Red Hat Certified System Administrator (RHCSA)</h3><p>Earned · February 2026</p></div>
+        <div class="credential-score"><strong>300/300</strong><span>Exam score</span></div>
+      </div>
+      <div class="learning-row"><span>Currently developing</span><div class="learning-items"><span>AWS Solutions Architect</span><span>Kubernetes</span><span>DevOps pipelines</span></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <p class="section-kicker">05 / SAY HELLO</p>
+        <h2>Have a project or opportunity<br /><span>in mind?</span></h2>
+        <p>I'm happy to connect about Linux, cloud infrastructure, DevOps, or interesting tech projects.</p>
+        <div class="contact-actions">
+          <!-- Replace the email below with your preferred public contact address. -->
+          <a class="button primary" href="mailto:your.email@example.com">Email me <span>↗</span></a>
+          <!-- Replace # with your LinkedIn profile URL. -->
+          <a class="button secondary" href="#" target="_blank" rel="noreferrer">LinkedIn profile ↗</a>
+          <!-- Replace # with your GitHub profile URL. -->
+          <a class="button secondary" href="#" target="_blank" rel="noreferrer">GitHub profile ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">meet<span>.</span></a><p>Designed & built with HTML and CSS.</p><a href="#home">Back to top ↑</a></div></footer>
+  <script>
+    const toggle = document.querySelector('.menu-toggle');
+    const links = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const isOpen = links.classList.toggle('is-open');
+      toggle.setAttribute('aria-expanded', String(isOpen));
+    });
+    links.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      links.classList.remove('is-open');
+      toggle.setAttribute('aria-expanded', 'false');
+    }));
+  </script>
+</body>
+</html>
