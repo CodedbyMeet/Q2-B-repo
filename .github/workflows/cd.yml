@@ -31,4 +31,5 @@ jobs:
 
             sudo docker pull $IMAGE:$TAG
             sudo docker rm -f myapp || true
-            sudo docker run -d --restart always --name myapp -p 8080:80 $IMAGE:$TAG
+
+            sudo docker run -d --restart always --name myapp -p 9090:80 $IMAGE:$TAG
