@@ -10,20 +10,25 @@ jobs:
   deploy:
     if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
+
     steps:
       - name: Deploy to EC2
-        uses: appleboy/ssh-action@v0.1.7
+        uses: appleboy/ssh-action@v1.2.0
+
         with:
           host: ${{ secrets.HOST_DNS }}
           username: ubuntu
           key: ${{ secrets.EC2_SSH_KEY }}
+
           script: |
+            set -e
+
             IMAGE=${{ secrets.DOCKER_USERNAME }}/q2-b-repo
             TAG=${{ github.event.workflow_run.head_sha }}
 
             sudo apt-get update -y
-            sudo apt-get install -y docker.io apache2
-            sudo docker rm -f q2-b-repo || true
+            sudo apt-get install -y docker.io
+
             sudo docker pull $IMAGE:$TAG
-            sudo docker run -d --name q2-b-repo -p 8080:80 $IMAGE:$TAG
-            sudo systemctl restart apache2
+            sudo docker rm -f myapp || true
+            sudo docker run -d --restart always --name myapp -p 8080:80 $IMAGE:$TAG
